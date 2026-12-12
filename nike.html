@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nike Concept Store Case Study</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #fff;
+    line-height: 1.6;
+    padding: 2rem 1.5rem;
+  }
+
+  .container { max-width: 1000px; margin: 0 auto; }
+
+  h1 { font-size: 2.8rem; color: #5C2224; margin-bottom: 0.3rem; }
+  h2 { font-size: 1.6rem; margin-bottom: 0.8rem; }
+  h3 { font-size: 1.2rem; margin: 1.5rem 0 0.6rem; }
+  h4 { font-size: 1rem; margin-bottom: 0.3rem; }
+
+  p, li { color: #fff; font-size: 0.95rem; }
+
+  .subhead { font-size: 1.1rem; color: #666; margin-bottom: 1.5rem; }
+
+  .meta { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2rem; font-size: 0.9rem; color: #333; }
+  .meta strong { display: block; font-size: 0.75rem; text-transform: uppercase; color: #999; }
+
+  section {
+    background: #333;
+    border: 1px solid #eee;
+    border-radius: 16px;
+    padding: 1.8rem;
+    margin-bottom: 1.8rem;
+  }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.8rem; }
+  @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+
+  .placeholder {
+  aspect-ratio: 4/3;
+  object-fit: contain;
+    
+    border-radius: 16px;
+    display: block;
+    transition: transform 0.2s ease;
+    width: 100%;
+    max-height: 220px;
+  }
+
+  .placeholderwide { 
+    
+  object-fit: contain;
+    border-radius: 16px;
+    display: block;
+    transition: transform 0.2s ease;
+    width: 100%;
+    max-height: 600px;
+   }
+
+  .row { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; }
+  .row .placeholder { flex: 1; min-width: 100px; }
+
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: 0.7rem; }
+
+  .tag {
+    display: inline-block;
+    background: #f3e6e6;
+    color: #5C2224;
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    margin: 0.2rem 0.2rem 0 0;
+  }
+
+  a { color: #5C2224; font-weight: bold; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="container">
+<a href="project.html" style="color: blue; font-weight: bold; text-decoration: underline;">Back to Projects</a>
+  <h1>Nike Concept Store</h1>
+  <p class="subhead">Case Study: Nike Concept Store – E-commerce Web Experience</p>
+
+  <div class="meta">
+    <div><strong>Role</strong>UI/UX Designer (Web)</div>
+    <div><strong>Platform</strong>Web</div>
+    <div><strong>Tools</strong>Figma</div>
+    <div><strong>Timeline</strong>3 Weeks</div>
+  </div>
+
+  <section>
+    <div class="grid">
+      <div>
+        <h2>Project Overview</h2>
+        <p>A conceptual e-commerce website for a Nike retail experience. The objective was a high-converting, visually striking storefront that captures Nike's energy while delivering a seamless shopping journey; from an impactful hero to detailed product pages, putting the product first.</p>
+      </div>
+      <div>
+        <h2>The Challenge</h2>
+        <p>Large e-commerce sites struggle to balance brand storytelling with functional product discovery. The homepage needed to feel dynamic and editorial without sacrificing usability, letting users quickly find categories (Men, Women, Kids) and filter products, sizes, and colors without friction.</p>
+      </div>
+    </div>
+    <h4 style="margin-top:1.5rem;">Key Objectives</h4>
+    <div>
+      <span class="tag">Bold immersive hero</span>
+      <span class="tag">Clear categorization</span>
+      <span class="tag">Effortless product detail page</span>
+      <span class="tag">Consistent branding</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Design System</h2>
+    <div class="grid">
+      <div>
+        <h4>Color Palette</h4>
+        <p>Deep maroon/burgundy <strong>#5C2224</strong> as the primary background for high contrast with white text. Teal and dark blue accents for buttons, with light grey backgrounds breaking up sections.</p>
+      </div>
+      <div>
+        <h4>Typography & Imagery</h4>
+        <p>Bold sans-serif (Montserrat style) for headlines, oversized hero text gives an editorial, poster-like feel. High-resolution floating product shots with drop shadows make the product the hero.</p>
+      </div>
+    </div>
+    
+      <img src="images/nike (1).png" class="placeholder">
+      
+  </section>
+
+  <section>
+    <h2>Key Features</h2>
+
+    <h3>A. Homepage & Hero Section</h3>
+    <p>This features an immersive hero with a massive signature shoe, bold headline ("Just do it, then do it again"), and prominent "Order now" CTA. Below, three floating value-prop cards cover Brand ("Over 10+ models"), Color ("Variety of colors"), and Price ("Affordable, buy and get 20% discount"). A clean 4-column grid features Men, Women, Kids, and New Products.</p>
+    <div class="row">
+      <img src="images/hero.png" class="placeholder">
+      <img src="images/card.png" class="placeholder">
+      <img src="images/grid 1.png" class="placeholder">
+      
+    </div>
+
+    <h3>B. Browsing & Filtering</h3>
+    <p>Features: Pill-shaped tab navigation (All, Men, Women, Kids) filters the product grid instantly, with the active tab in dark teal. A clean, responsive product grid shows large images on teal backgrounds with product name and price; many products viewable without clutter.</p>
+    <div class="row">
+      <img src="images/grid tab.png" class="placeholder">
+      <img src="images/women eg.png" class="placeholder">
+    </div>
+
+    <h3>C. Footer</h3>
+    <p>Features: Dark maroon footer with clean columns: Quick Links (Account, Cart), Helpful Links (Shop, Privacy, FAQ), Our Information (Address, Contact), and a "Get in touch" feedback form. Social icons and payment logos (Verve, Apple Pay, Mastercard, PayPal) build reassurance.</p>
+    <div class="row">
+       <img src="images/footer.png" class="placeholder">
+        <img src="images/icons.png" class="placeholder">
+    </div>
+  </section>
+
+  <section>
+    <h2>UI Highlights & Micro-interactions</h2>
+    <ul>
+      <li><strong>Use of Negative Space:</strong> Product detail pages use ample whitespace, making the shoe feel premium and directing the eye precisely.</li>
+      <li><strong>Card Design:</strong> Teal product card backgrounds contrast sharply with the page, making products feel like physical items on a shelf.</li>
+      <li><strong>Consistent CTAs:</strong> From maroon hero buttons to yellow/black PDP buttons, calls-to-action are always distinct and readable.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>All Screens</h2>
+    <img src="images/all screens nike.png" class="placeholderwide">
+  </section>
+
+  <section>
+    <h2>Key Takeaways</h2>
+    <ul>
+      <li><strong>Product is King:</strong> Imagery must be flawless — the layout always serves to highlight the product, never competes with it.</li>
+      <li><strong>Hierarchy is Everything:</strong> Strict typographic hierarchy (headline, sub-headline, price, CTA) prevents user overwhelm amid visual stimulus.</li>
+      <li><strong>Brand Cohesion:</strong> A consistent deep maroon across header, value cards, and footer ties the experience together and reinforces identity.</li>
+    </ul>
+    <p style="margin-top:1rem;"><a href="#">View the full interactive prototype →</a></p>
+  </section>
+
+</div>
+</body>
+</html>
+

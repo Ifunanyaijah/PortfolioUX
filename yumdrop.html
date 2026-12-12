@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yumdrop Case Study</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #1a1a1a;
+    line-height: 1.6;
+    padding: 2rem 1.5rem;
+  }
+
+  .container { max-width: 1000px; margin: 0 auto; }
+
+  h1 { font-size: 2.8rem; color: #ED1C24; margin-bottom: 0.3rem; }
+  h2 { font-size: 1.6rem; margin-bottom: 0.8rem; }
+  h3 { font-size: 1.2rem; margin: 1.5rem 0 0.6rem; }
+  h4 { font-size: 1rem; margin-bottom: 0.3rem; }
+
+  p, li { color: #444; font-size: 0.95rem; }
+
+  .subhead { font-size: 1.1rem; color: #666; margin-bottom: 1.5rem; }
+
+  .meta { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2rem; font-size: 0.9rem; }
+  .meta strong { display: block; font-size: 0.75rem; text-transform: uppercase; color: #999; }
+
+  section {
+    background: #fafafa;
+    border: 1px solid #eee;
+    border-radius: 16px;
+    padding: 1.8rem;
+    margin-bottom: 1.8rem;
+  }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.8rem; }
+  @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+
+  .placeholder {
+  object-fit: contain;
+    border: 2px solid #1a1a1a;
+    border-radius: 16px;
+    display: block;
+    transition: transform 0.2s ease;
+    width: 80%;
+    margin-top: 1rem;
+  }
+  .placeholderone {
+     object-fit: contain;
+    border: 2px solid #1a1a1a;
+    border-radius: 16px;
+    display: block;
+    transition: transform 0.2s ease;
+    max-width: 25%;
+    height: auto;
+    margin-top: 1rem;
+  }
+
+  .placeholder.wide { aspect-ratio: 16/9; max-height: 220px; }
+
+  .row { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; }
+  .row .placeholder { flex: 1; min-width: 100px; }
+
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: 0.7rem; }
+
+  .tag {
+    display: inline-block;
+    background: #fde8e8;
+    color: #ED1C24;
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    margin: 0.2rem 0.2rem 0 0;
+  }
+
+  a { color: blue; font-weight: bold; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="container">
+<a href="project.html" style="color: blue; font-weight: bold; text-decoration: underline;">Back to Projects</a>
+  <h1>Yumdrop</h1>
+  
+  <p class="subhead">Case Study: YumDrop – Seamless Food Delivery Experience</p>
+  
+
+  <div class="meta">
+    <div><strong>Role</strong>UI/UX Designer</div>
+    <div><strong>Platform</strong>Mobile</div>
+    <div><strong>Tools</strong>Figma</div>
+    <div><strong>Timeline</strong>4 Weeks</div>
+  </div>
+
+  <section>
+    <div class="grid">
+      <div>
+        <h2>Project Overview</h2>
+        <p>YumDrop is a conceptual mobile app designed to streamline food ordering and delivery; creating a visually pleasing, intuitive, and frictionless experience from hunger to doorstep.</p>
+      </div>
+      <div>
+        <h2>The Challenge</h2>
+        <p>Online food ordering is often overwhelming: cluttered menus, complex checkout, poor tracking. The goal was to reduce cognitive load, build trust, and stimulate appetite through visual design.</p>
+      </div>
+    </div>
+    <h4 style="margin-top:1.5rem;">Key Objectives</h4>
+    <div>
+      <span class="tag">Visual onboarding</span>
+      <span class="tag">Categorized menu</span>
+      <span class="tag">Streamlined checkout</span>
+      <span class="tag">Real-time tracking</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Design System</h2>
+    <div class="grid">
+      <div>
+        <h4>Color Palette</h4>
+        <p>Primary red <strong>#ED1C24</strong> paired with clean whites and soft pink/grey backgrounds. Green for success states.</p>
+      </div>
+      <div>
+        <h4>Typography & Imagery</h4>
+        <p>Modern sans-serif, bold weights for prices and CTAs. High-quality food photography to trigger hunger.</p>
+      </div>
+    </div>
+   <img src="images/yumdrop.png" class="placeholder">
+  </section>
+
+  <section>
+    <h2>Key Features</h2>
+
+    <h3>A. Onboarding & Authentication</h3>
+    <p> I included welcome screens with clear value props, a simple bio sign-up with checkmarks, and a two-step OTP password reset flow.</p>
+    <div class="row">
+      <img src="images/ONBOARDIN 3.png" class="placeholderone">
+       <img src="images/Verification Code.png" class="placeholderone">
+        <img src="images/SIGN UP (1).png" class="placeholderone">
+      
+    </div>
+
+    <h3>B. Discovery & Menu Browsing</h3>
+    <p>I chose to add image-heavy category cards (Main dishes, Fast food, Salad, Fruit), detailed product pages with ratings and quantity selectors, and a favorites tab for quick reordering.</p>
+    <div class="row">
+      <img src="images/home.png" class="placeholderone">
+      <img src="images/FAVOURITE.png" class="placeholderone">
+      <img src="images/Fruit.png" class="placeholderone">
+    </div>
+
+    <h3>C. Checkout & Order Confirmation</h3>
+    <p>This section features consolidated confirm screen with delivery location, payment method, and transparent cost breakdown, followed by a congratulations screen.</p>
+    <div class="row">
+      <img src="images/confirm order.png" class="placeholderone">
+      <img src="images/order_complete.png" class="placeholderone">
+    </div>
+  </section>
+
+  <section>
+    <h2>UI Highlights</h2>
+    <ul>
+      <li><strong>Bottom Navigation Bar:</strong> Persistent tab bar with a floating cart button for one-thumb access.</li>
+      <li><strong>Bottom Sheets:</strong> Rounded detail sheets keep food photography visible while browsing.</li>
+      <li><strong>Micro-interactions:</strong> Green checkmarks and red "Verify" buttons guide the eye to key actions.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>All Screens</h2>
+    <img src="images/all screens yumdrop.png" class="placeholder">
+  </section>
+
+  <section>
+    <h2>Key Takeaways</h2>
+    <ul>
+      <li><strong>Visual Hierarchy:</strong> Imagery does the heavy lifting; text and buttons support it.</li>
+      <li><strong>Frictionless Navigation:</strong> A persistent bottom tab bar is essential for mobile.</li>
+      <li><strong>Clear Feedback:</strong> Every action needs visual confirmation to build trust.</li>
+    </ul>
+    <p style="margin-top:1rem;"><a href="#">View the full interactive prototype →</a></p>
+  </section>
+
+</div>
+</body>
+</html>
