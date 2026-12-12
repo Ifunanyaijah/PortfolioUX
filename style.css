@@ -722,11 +722,13 @@ header {
 /* ===== Phones ===== */
 @media (max-width: 480px) {
     header {
-        padding: 15px 10px;
-        flex-direction: column;
-        gap: 10px;
-    }
+    flex-direction: row;
+    justify-content: flex-start;
+}
 
+.menu-toggle {
+    margin-right: auto; 
+}
     .logo {
         font-size: 18px;
     }
