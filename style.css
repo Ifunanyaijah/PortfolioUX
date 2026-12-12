@@ -731,6 +731,7 @@ header {
 }
     .logo {
         font-size: 18px;
+        margin-left: auto;
     }
 
     .home-text h2 {
