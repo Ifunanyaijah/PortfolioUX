@@ -557,6 +557,28 @@ header {
 }
 
 @media (max-width: 768px) {
+
+    .list-tools {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 15px; 
+        padding: 0; 
+        width: 100%;
+    }
+
+    .list-tools li {
+        flex: none; 
+        width: 100%;
+    }
+
+    .list-tools a {
+        width: 100%;
+        padding: 15px 10px; 
+        font-size: 0.85rem;
+        white-space: nowrap; 
+        gap: 5px; 
+    }
+
     .projects-container {
         grid-template-columns: 1fr;
         padding: 15px;
